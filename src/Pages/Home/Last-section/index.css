@@ -1,0 +1,129 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap');
+
+body {
+    background-color: #000000 !important;
+    background-image: none !important;
+}
+
+.Footer {
+    background-color: #000000;
+    z-index: 10;
+    position: relative;
+    padding: 40px 20px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    padding-top: 40px;
+}
+
+.Footer h1 {
+    color: transparent;
+    -webkit-text-stroke: 3px white;
+    font-size: 80px;
+    font-weight: 900;
+    text-transform: uppercase;
+    font-family: 'Roboto', sans-serif;
+    margin: 0 0 60px 0;
+}
+
+.pricing-cards {
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+    justify-content: center;
+    align-items: stretch;
+    max-width: 1200px;
+    width: 100%;
+}
+
+.card-1, .card-2, .card-3, .card-4 {
+    background-color: #1a1a1a;
+    border: 2px solid #ff0000;
+    border-radius: 15px;
+    padding: 40px 30px;
+    flex: 1;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+    min-height: 500px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.card-1:hover, .card-2:hover, .card-3:hover, .card-4:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(255, 0, 0, 0.4);
+    border-color: #ffffff;
+}
+
+.card-1 h3, .card-2 h3, .card-3 h3, .card-4 h3 {
+    color: #ff0000;
+    font-size: 28px;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-family: 'Roboto', sans-serif;
+    margin: 0 0 20px 0;
+}
+
+.card-1 .price, .card-2 .price, .card-3 .price, .card-4 .price {
+    color: #ffffff;
+    font-size: 48px;
+    font-weight: 900;
+    font-family: 'Roboto', sans-serif;
+    margin: 20px 0;
+}
+
+.card-1 .period, .card-2 .period, .card-3 .period, .card-4 .period {
+    color: #cccccc;
+    font-size: 16px;
+    font-family: 'Roboto', sans-serif;
+    margin-top: -10px;
+}
+
+.card-1 ul, .card-2 ul, .card-3 ul, .card-4 ul {
+    list-style: none;
+    padding: 0;
+    margin: 30px 0;
+    text-align: left;
+}
+
+.card-1 li, .card-2 li, .card-3 li, .card-4 li {
+    color: #ffffff;
+    font-size: 16px;
+    margin: 15px 0;
+    font-family: 'Roboto', sans-serif;
+    display: flex;
+    align-items: center;
+}
+
+.card-1 li::before, .card-2 li::before, .card-3 li::before, .card-4 li::before {
+    content: '✓';
+    color: #ff0000;
+    font-weight: bold;
+    margin-right: 10px;
+    font-size: 18px;
+}
+
+.card-1 button, .card-2 button, .card-3 button, .card-4 button {
+    background-color: transparent;
+    color: #ffffff;
+    border: 2px solid #ff0000;
+    padding: 15px 30px;
+    font-size: 16px;
+    font-weight: bold;
+    text-transform: uppercase;
+    cursor: pointer;
+    font-family: 'Roboto', sans-serif;
+    transition: all 0.4s ease;
+    margin-top: auto;
+}
+
+.card-1 button:hover, .card-2 button:hover, .card-3 button:hover, .card-4 button:hover {
+    background-color: #ff0000;
+    color: #ffffff;
+    transform: scale(1.05);
+}
+

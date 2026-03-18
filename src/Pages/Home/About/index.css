@@ -1,0 +1,158 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap');
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #000000 !important;
+    background-image: none !important;
+}
+
+.About {
+    background-color: #000000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    position: relative;
+    z-index: 10;
+    margin: 0;
+}
+
+.about-container {
+    display: flex;
+    max-width: 1200px;
+    width: 100%;
+    gap: 60px;
+    align-items: center;
+    justify-content: center;
+    flex-direction: row-reverse;
+}
+
+.about-content {
+    flex: 1;
+    color: white;
+    font-family: 'Roboto', sans-serif;
+    text-align: left;
+}
+
+.about-content h1 {
+    color: #ffffff;
+    font-size: 60px;
+    font-weight: 900;
+    text-transform: uppercase;
+    margin: 0 0 20px 0;
+    text-align: left;
+}
+
+.about-content h2 {
+    color: #ff0000;
+    font-size: 48px;
+    font-weight: 700;
+    text-transform: uppercase;
+    margin: 0 0 30px 0;
+    text-align: left;
+}
+
+.about-content p {
+    color: #cccccc;
+    font-size: 18px;
+    line-height: 1.6;
+    margin: 0 0 40px 0;
+    max-width: 600px;
+    text-align: left;
+}
+
+.stats {
+    display: flex;
+    gap: 40px;
+    margin-bottom: 40px;
+    justify-content: flex-start;
+}
+
+.stat {
+    text-align: left;
+}
+
+.stat h3 {
+    color: #ff0000;
+    font-size: 36px;
+    font-weight: 900;
+    margin: 0 0 10px 0;
+}
+
+.stat p {
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 500;
+    margin: 0;
+    text-transform: uppercase;
+    text-align: left;
+}
+
+.about-content button {
+    background-color: transparent;
+    color: #ffffff;
+    border: 2px solid #ff0000;
+    padding: 15px 40px;
+    font-size: 16px;
+    font-weight: bold;
+    text-transform: uppercase;
+    cursor: pointer;
+    font-family: 'Roboto', sans-serif;
+    transition: all 0.4s ease;
+    align-self: flex-start;
+}
+
+.about-content button:hover {
+    background-color: #ff0000;
+    color: #ffffff;
+    transform: scale(1.05);
+    box-shadow: 0 10px 30px rgba(255, 0, 0, 0.4);
+}
+
+.about-image {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.about-image img {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    border-radius: 20px;
+    border: 3px solid #ff0000;
+    box-shadow: 0 20px 40px rgba(255, 0, 0, 0.3);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.about-image img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 25px 50px rgba(255, 0, 0, 0.5);
+}
+
+@media (max-width: 768px) {
+    .about-container {
+        flex-direction: column;
+        gap: 40px;
+    }
+    
+    .about-content h1 {
+        font-size: 48px;
+    }
+    
+    .about-content h2 {
+        font-size: 36px;
+    }
+    
+    .stats {
+        gap: 20px;
+    }
+    
+    .stat h3 {
+        font-size: 28px;
+    }
+}

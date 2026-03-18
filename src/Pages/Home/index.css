@@ -1,0 +1,90 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap');
+
+
+html, body {
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    width: 100vw;
+    overflow-x: hidden;
+}
+
+.back-ground {
+    position: fixed;       /* stay in place while scrolling */
+    width: 100vw;          /* full viewport width */
+    height: 100vh;         /* full viewport height */
+    object-fit: cover;     /* cover the area without distortion */
+    top: 0;
+    left: 0;
+    z-index: -1;           /* behind all other content */
+}
+
+
+.section {
+    position: relative;
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    align-items: center;       /* vertical centering */
+    justify-content: center;   /* horizontal centering */
+    font-family: 'Roboto', sans-serif;
+    font-weight: 900; /* extra bold */
+    transition: 
+        transform 0.3s ease, 
+        color 0.3s ease, 
+        background-size 0.3s ease;
+    margin: 0;                
+    padding: 0;             
+}
+
+.Description {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    z-index: 1;
+    text-align: left;
+    color: white;
+    font-family: 'Roboto', sans-serif;
+    font-weight: 900; /* 🔥 extra bold */
+    text-transform: uppercase;
+    width: 80%;
+    max-width: 800px;
+}
+
+.Description h2 {
+    margin: 0;
+}
+
+.Description h1 {
+    color: white;
+    font-size: 120px;
+    margin: 0;
+    line-height: 1;
+}
+
+.Description button {
+    position: relative;
+    overflow: hidden;
+    background-color: #ff0000;
+    color: white;
+    border: 2px solid white;
+    padding: 20px 40px;
+    font-size: 20px;
+    font-weight: bold;
+    text-transform: uppercase;
+    cursor: pointer;
+    width: fit-content;
+    font-family: 'Roboto', sans-serif;
+    transition: 
+        transform 0.3s ease, 
+        color 0.3s ease, 
+        background-size 0.3s ease; /* animate the fill */
+}
+
+.Description button:hover {
+    transform: scale(1.05);
+    background-size: 100% 100%; /* fill from top to bottom */
+    color: white;
+}
